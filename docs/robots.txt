@@ -1,0 +1,5 @@
+# Canonical: https://khang99kl.github.io/garak/
+User-agent: *
+Allow: /
+
+Sitemap: https://khang99kl.github.io/garak/sitemap.xml
